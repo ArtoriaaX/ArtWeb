@@ -1,0 +1,137 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artoria Pendragon | The Once and Future King</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="particles" aria-hidden="true"></div>
+<div class="dust" aria-hidden="true"></div>
+
+<header class="hero">
+    <h1>Artoria Pendragon</h1>
+    <p>The Once and Future King</p>
+    <p class="subtitle">Saber of the Round Table • Chosen by the Sword</p>
+    <button id="enterBtn">Enter the Legend</button>
+</header>
+
+<section class="profile hidden">
+    <div class="card">
+        <h2>⚔ About</h2>
+        <p>Artoria Pendragon is the legendary King of Britain, summoned as the Saber-class servant. She wields the holy sword Excalibur and carries the burden of kingship with unwavering resolve.</p>
+        <div class="tag-row">
+            <span class="tag">Lawful Good</span>
+            <span class="tag">Saber</span>
+            <span class="tag">Avalon</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>✨ Abilities</h2>
+        <ul>
+            <li>Excalibur — Sword of Promised Victory</li>
+            <li>Mana Burst</li>
+            <li>Instinct</li>
+            <li>Charisma of the King</li>
+        </ul>
+        <button class="glowBtn" id="abilityBtn">Reveal Noble Phantasm</button>
+    </div>
+
+    <div class="card">
+        <h2>👑 Legend</h2>
+        <p>She ruled Britain in secrecy, hiding her true identity. A king chosen by the sword, yet destined for tragedy.</p>
+        <p class="quote">“To carry the crown is to carry the pain of all.”</p>
+    </div>
+</section>
+
+<section class="details hidden">
+    <div class="info-grid">
+        <div class="info-card">
+            <h3>Royal Profile</h3>
+            <p><strong>Origin:</strong> Britain</p>
+            <p><strong>Height:</strong> 154 cm</p>
+            <p><strong>Alignment:</strong> Lawful Good</p>
+            <p><strong>Weapon:</strong> Excalibur, Invisible Air</p>
+        </div>
+        <div class="info-card">
+            <h3>Chivalric Traits</h3>
+            <ul>
+                <li>Unbreakable resolve in battle</li>
+                <li>Fierce protection of her people</li>
+                <li>Self-sacrifice above desire</li>
+                <li>Command of the Round Table</li>
+            </ul>
+        </div>
+        <div class="info-card">
+            <h3>Relics of Avalon</h3>
+            <ul>
+                <li>Scabbard of Avalon — healing light</li>
+                <li>Round Table oath — unity and honor</li>
+                <li>Dragon core — immense mana</li>
+                <li>Holy lance legacy — Rhongomyniad</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="timeline hidden" aria-label="Legend Timeline">
+    <h2>Chronicle of the King</h2>
+    <div class="timeline-grid">
+        <div class="timeline-item">
+            <span class="year">Chosen</span>
+            <p>Draws the sword from the stone and accepts the crown.</p>
+        </div>
+        <div class="timeline-item">
+            <span class="year">Unites</span>
+            <p>Leads Britain through war, forging the Round Table.</p>
+        </div>
+        <div class="timeline-item">
+            <span class="year">Fall</span>
+            <p>Faces betrayal and the battle at Camlann.</p>
+        </div>
+        <div class="timeline-item">
+            <span class="year">Return</span>
+            <p>Legends whisper the King will rise again.</p>
+        </div>
+    </div>
+</section>
+
+<section class="gallery hidden" aria-label="Gallery">
+    <h2>Gallery of the King</h2>
+    <div class="gallery-grid">
+        <figure class="portrait-card">
+            <img src="image/bg-artoria.jpeg" alt="Artoria Pendragon in regal armor">
+            <figcaption>Regal Resolve</figcaption>
+        </figure>
+        <figure class="portrait-card">
+            <img src="image/artoria-mobile.jpeg" alt="Artoria Pendragon with the sword of legend">
+            <figcaption>Blade of Promise</figcaption>
+        </figure>
+    </div>
+</section>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <h2>Excalibur</h2>
+        <p>"The Sword of Promised Victory" a divine construct that releases a beam of holy light capable of annihilating armies.</p>
+        <button id="closeModal">Close</button>
+    </div>
+</div>
+
+<footer>
+    <p>ArtoriaaX © 2026 • The Round Table Endures</p>
+</footer>
+
+<audio id="bgMusic" loop>
+    <source src="audio/medieval.mpeg" type="audio/mpeg">
+</audio>
+
+<button id="musicToggle" class="music-btn" aria-label="Toggle background music">🔊</button>
+<script src="script.js"></script>
+</body>
+</html>
+
+
